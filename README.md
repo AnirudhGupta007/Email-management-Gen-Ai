@@ -64,6 +64,7 @@ An end-to-end intelligent email assistant built using FastAPI, Google Gemini (Ge
 ↓
 [ FastAPI Endpoints ]
 
+
 ---
 
 ## 🧾 FastAPI Endpoints
@@ -124,24 +125,25 @@ duckdb
 pandas
 sentence-transformers
 better-profanity
+
 🧪 Models Used
 ✅ Successfully Integrated:
 
-Google Gemini
+-Google Gemini
 
-SentenceTransformer (all-MiniLM-L6-v2)
+-SentenceTransformer (all-MiniLM-L6-v2)
 
-VADER Sentiment
+-VADER Sentiment
 
-better-profanity
+-better-profanity
 
 ❌ Not Used / Dropped:
 
-DistilBERT (too slow for real-time)
+-DistilBERT (too slow for real-time)
 
-OpenAI embeddings (avoided API-mixing)
+-OpenAI embeddings (avoided API-mixing)
 
-Rule-based classification
+-Rule-based classification
 
 🛡️ Ethics & Safeguards
 ⚠️ Profanity Filter: Prevents offensive replies
@@ -151,13 +153,13 @@ Rule-based classification
 🛑 No Hallucination Rule: Gemini is instructed not to fabricate
 
 🚧 Known Challenges
-Embedding type mismatches
+-Embedding type mismatches
 
-Windows-specific ChromaDB locks
+-Windows-specific ChromaDB locks
 
-Prompt tuning for Gemini hallucinations
+-Prompt tuning for Gemini hallucinations
 
-State management between FastAPI endpoints
+-State management between FastAPI endpoints
 
 📈 Future Enhancements
 🔐 Add user authentication
@@ -176,6 +178,3 @@ This project is for educational and demo purposes. For enterprise use, consult l
 🤝 Contributions
 Pull requests and discussions are welcome! Feel free to fork and adapt for enterprise use cases like CRM automation or virtual email assistants.
 
-diff
-Copy
-Edit
